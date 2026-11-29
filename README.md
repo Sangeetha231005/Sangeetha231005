@@ -15,13 +15,13 @@
   <a href="https://www.linkedin.com/in/sangeetha-m-2b10a8301/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:m.sangeethallal@gmail.com">
+  <a href="mailto:m.sangeetha11a1@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/Sangeetha231005">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://leetcode.com/u/YOUR-LEETCODE-ID/">
+  <a href="https://leetcode.com/u/Sangeetha__M/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
@@ -42,7 +42,7 @@
   <i>"Building intelligent, secure and trustworthy AI systems that solve real-world problems."</i>
 </p>
 
-I'm a Computer Science and Engineering student and **Technical Product Development Intern at Sustain World**, passionate about Artificial Intelligence, Machine Learning and developing intelligent applications.
+I'm a Computer Science and Engineering student , passionate about Artificial Intelligence, Machine Learning and developing intelligent applications.
 
 My interests revolve around building practical AI solutions using Generative AI, Large Language Models, Retrieval-Augmented Generation, AI Agents and Responsible AI.
 
@@ -58,13 +58,11 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 - 🏫 **College:** Sri Shakthi Institute of Engineering and Technology
 - 📅 **Batch:** 2023 – 2027
 - 📈 **CGPA:** 8.81
-- 📍 **Location:** Coimbatore, India
 
 </td>
 <td width="50%" valign="top">
-
-- 💼 **Current Role:** Technical Product Development Intern
-- 🏢 **Organization:** Sustain World
+  
+- 📍 **Location:** Coimbatore, India
 - 🤖 **Primary Interest:** AI Engineering
 - 🧠 **Focus:** GenAI, LLMs, RAG & AI Security
 - 🎯 **Goal:** AI / Machine Learning Engineer
@@ -83,29 +81,6 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 - ⚖️ Responsible AI and Explainable AI
 - 🔐 AI Security and LLM Guardrails
 - ⚙️ MLOps and LLMOps
-
----
-
-<!-- ===================================================== -->
-<!--                  PROFESSIONAL EXPERIENCE              -->
-<!-- ===================================================== -->
-
-## 💼 Professional Experience
-
-### Technical Product Development Intern
-
-**Sustain World** | October 2026 – Present
-
-📍 Coimbatore, Tamil Nadu, India
-
-- Contributing to technical product development and full-stack application engineering.
-- Working with Python, FastAPI, React, TypeScript and PostgreSQL.
-- Developing backend APIs and frontend features for enterprise applications.
-- Contributing to ESG Audit & Assurance workflows, including users, roles, audit logs and governance.
-- Working with Git, GitHub, pull requests and collaborative sprint-based development.
-- Participating in debugging, API integration, testing and feature development.
-
-**Technologies:** Python · FastAPI · React · TypeScript · PostgreSQL · SQLAlchemy · Git · Docker
 
 ---
 
@@ -302,7 +277,7 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 </p>
 
 <p align="center">
-  <a href="YOUR-ETHOS-REPOSITORY-LINK">
+  <a href="https://github.com/Sangeetha231005/Ethos-Ethical-AI-Framework-for-Loan-Approval">
     <img src="https://img.shields.io/badge/View%20Code-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
@@ -344,7 +319,7 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 </p>
 
 <p align="center">
-  <a href="YOUR-TRUTHTERMS-REPOSITORY-LINK">
+  <a href="https://github.com/Sangeetha231005/TruthTerms-AI-GraphRAG-Based-Legal-Document-Analysis-System">
     <img src="https://img.shields.io/badge/View%20Code-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
@@ -437,46 +412,6 @@ Co-authored a research paper on brain tumor detection and classification using M
 ---
 
 <!-- ===================================================== -->
-<!--                 TECHNICAL EVENTS                      -->
-<!-- ===================================================== -->
-
-## 🌟 Technical Events & Activities
-
-### 🚀 NVIDIA Expo – Blackwell to RTX
-
-📍 CODISSIA, Coimbatore | January 2026
-
-- Explored NVIDIA's GPU architecture evolution from Blackwell to RTX.
-- Learned about GPU acceleration in AI and Deep Learning.
-- Explored real-time ray tracing and AI-powered graphics.
-- Gained insights into AI inference, gaming and advanced rendering technologies.
-
----
-
-<!-- ===================================================== -->
-<!--                 GITHUB CONTRIBUTIONS                   -->
-<!-- ===================================================== -->
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sangeetha231005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sangeetha231005&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sangeetha231005&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🟩 Contribution Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2c5364/Sangeetha231005" alt="GitHub Contribution Chart" width="100%" />
-</p>
-
----
-
-<!-- ===================================================== -->
 <!--                       CONNECT                         -->
 <!-- ===================================================== -->
 
@@ -488,7 +423,7 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
   <a href="https://www.linkedin.com/in/sangeetha-m-2b10a8301/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:m.sangeethallal@gmail.com">
+  <a href="mailto:m.sangeetha11a1@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/Sangeetha231005">
