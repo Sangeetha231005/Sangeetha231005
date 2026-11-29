@@ -48,6 +48,8 @@ My interests revolve around building practical AI solutions using Generative AI,
 
 I enjoy working across the AI development lifecycle — from data preprocessing and model development to backend engineering, API integration and deployment.
 
+---
+
 ### 🪪 Quick Facts
 
 <table>
@@ -70,6 +72,8 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 </td>
 </tr>
 </table>
+
+---
 
 ### ⚡ Areas of Interest
 
@@ -192,7 +196,7 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 </p>
 
 <p align="center">
-  <a href="https://lnkd.in/gSuBep86">
+  <a href="https://github.com/Sangeetha231005/GuardSync">
     <img src="https://img.shields.io/badge/View%20Project-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
