@@ -26,9 +26,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sangeetha231005&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
-</p>
 
 ---
 
