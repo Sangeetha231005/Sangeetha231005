@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer+%F0%9F%A4%96;Building+GenAI+%26+GraphRAG+Applications;Exploring+AI+Security+%26+Responsible+AI;Python+%7C+FastAPI+%7C+PyTorch+%7C+React;Turning+Ideas+into+Intelligent+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Aspiring+AI%2FML+Engineer+%F0%9F%A4%96;Building+Intelligent+Machine+Learning+Systems;Exploring+Deep+Learning+%26+Neural+Networks;Developing+GenAI+%26+RAG+Applications;Python+%7C+PyTorch+%7C+TensorFlow+%7C+FastAPI;Transforming+Data+into+Intelligent+Solutions" />
 </p>
 
 <p align="center">
