@@ -1,225 +1,184 @@
 
 <!-- ===================================================== -->
-<!--                    HEADER BANNER                      -->
+<!--                  PREMIUM HEADER                       -->
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sangeetha%20M&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20%E2%80%A2%20GenAI%20%E2%80%A2%20RAG%20%E2%80%A2%20AI%20Security&descAlignY=68&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:102A43,100:00B4D8&height=210&section=header&text=SANGEETHA%20M&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=AI%20ENGINEERING%20%7C%20GENERATIVE%20AI%20%7C%20INTELLIGENT%20SYSTEMS&descSize=14&descAlignY=60&descColor=B9EFFF" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer+%F0%9F%A4%96;Building+GenAI+%26+GraphRAG+Applications;Exploring+AI+Security+%26+Responsible+AI;Python+%7C+FastAPI+%7C+PyTorch+%7C+React;Turning+Ideas+into+Intelligent+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer+%F0%9F%A4%96;Building+Intelligent+AI+Applications;Exploring+LLMs+%7C+RAG+%7C+AI+Agents;Engineering+Secure+%26+Responsible+AI;Turning+Ideas+Into+Intelligent+Systems" />
 </p>
 
 <p align="center">
+  <a href="https://github.com/Sangeetha231005">
+    <img src="https://img.shields.io/badge/GitHub-Profile-101827?style=for-the-badge&logo=github&logoColor=00D9FF" />
+  </a>
   <a href="https://www.linkedin.com/in/sangeetha-m-2b10a8301/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-101827?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
   </a>
   <a href="mailto:m.sangeethallal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-101827?style=for-the-badge&logo=gmail&logoColor=00D9FF" />
   </a>
-  <a href="https://github.com/Sangeetha231005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/YOUR-LEETCODE-ID/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sangeetha231005&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
 </p>
 
 ---
 
 <!-- ===================================================== -->
-<!--                       ABOUT ME                        -->
+<!--                     INTRODUCTION                      -->
 <!-- ===================================================== -->
 
-## 👩‍💻 About Me
+## `01` — About Me
 
 <p align="center">
-  <i>"Building intelligent, secure and trustworthy AI systems that solve real-world problems."</i>
+  <i>Building intelligent, secure and trustworthy AI systems that solve real-world problems.</i>
 </p>
 
-I'm a Computer Science and Engineering student and **Technical Product Development Intern at Sustain World**, passionate about Artificial Intelligence, Machine Learning and developing intelligent applications.
+I'm a Computer Science and Engineering student passionate about **Artificial Intelligence, Machine Learning and Generative AI**.
 
-My interests revolve around building practical AI solutions using Generative AI, Large Language Models, Retrieval-Augmented Generation, AI Agents and Responsible AI.
+I enjoy transforming complex problems into intelligent applications using Large Language Models, Retrieval-Augmented Generation, Machine Learning and modern software engineering.
 
-I enjoy working across the AI development lifecycle — from data preprocessing and model development to backend engineering, API integration and deployment.
+My focus is on building AI systems that are not only intelligent but also explainable, secure and practical.
 
-### 🪪 Quick Facts
+### Profile Overview
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-- 🎓 **Education:** B.E. Computer Science & Engineering
-- 🏫 **College:** Sri Shakthi Institute of Engineering and Technology
-- 📅 **Batch:** 2023 – 2027
-- 📈 **CGPA:** 8.81
-- 📍 **Location:** Coimbatore, India
+**EDUCATION**
+
+B.E. Computer Science & Engineering
+
+Sri Shakthi Institute of Engineering and Technology
+
+**ACADEMIC DETAILS**
+
+- Batch: 2023 – 2027
+- CGPA: 8.81
+- Location: Coimbatore, India
 
 </td>
 <td width="50%" valign="top">
 
-- 💼 **Current Role:** Technical Product Development Intern
-- 🏢 **Organization:** Sustain World
-- 🤖 **Primary Interest:** AI Engineering
-- 🧠 **Focus:** GenAI, LLMs, RAG & AI Security
-- 🎯 **Goal:** AI / Machine Learning Engineer
+**TECHNICAL FOCUS**
+
+- Generative AI & LLMs
+- RAG & GraphRAG
+- Machine Learning & Deep Learning
+- AI Security & Responsible AI
+- NLP & Computer Vision
+
+**CAREER INTEREST**
+
+AI Engineer · ML Engineer · GenAI Engineer
 
 </td>
 </tr>
 </table>
 
-### ⚡ Areas of Interest
-
-- 🤖 Generative AI, LLMs and AI Agents
-- 🔍 Retrieval-Augmented Generation (RAG) and GraphRAG
-- 🧠 Machine Learning and Deep Learning
-- 📝 Natural Language Processing
-- 👁️ Computer Vision
-- ⚖️ Responsible AI and Explainable AI
-- 🔐 AI Security and LLM Guardrails
-- ⚙️ MLOps and LLMOps
-
 ---
 
 <!-- ===================================================== -->
-<!--                  PROFESSIONAL EXPERIENCE              -->
+<!--                     EXPERTISE                         -->
 <!-- ===================================================== -->
 
-## 💼 Professional Experience
-
-### Technical Product Development Intern
-
-**Sustain World** | October 2026 – Present
-
-📍 Coimbatore, Tamil Nadu, India
-
-- Contributing to technical product development and full-stack application engineering.
-- Working with Python, FastAPI, React, TypeScript and PostgreSQL.
-- Developing backend APIs and frontend features for enterprise applications.
-- Contributing to ESG Audit & Assurance workflows, including users, roles, audit logs and governance.
-- Working with Git, GitHub, pull requests and collaborative sprint-based development.
-- Participating in debugging, API integration, testing and feature development.
-
-**Technologies:** Python · FastAPI · React · TypeScript · PostgreSQL · SQLAlchemy · Git · Docker
-
----
-
-<!-- ===================================================== -->
-<!--                     TECH STACK                        -->
-<!-- ===================================================== -->
-
-## 🛠️ Tech Stack & Tools
+## `02` — Technical Expertise
 
 ### Programming Languages
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" />
 </p>
 
-### AI / ML / Deep Learning
+### Artificial Intelligence & Machine Learning
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-00B4D8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GraphRAG-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SHAP-Explainable%20AI-E74C3C?style=for-the-badge" />
+<p>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-00B4D8?style=flat-square" />
+  <img src="https://img.shields.io/badge/GraphRAG-6A5ACD?style=flat-square" />
+  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square" />
+  <img src="https://img.shields.io/badge/SHAP-Explainable%20AI-E74C3C?style=flat-square" />
 </p>
 
-### Backend & Frontend Development
+### Backend & Frontend Engineering
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=fastapi,django,flask,react,vite,nodejs" />
 </p>
 
-### Databases & Vector Databases
+### Databases & Vector Search
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" />
-</p>
+### Tools & Infrastructure
 
-### DevOps & Development Tools
-
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,vscode,postman,nginx" />
 </p>
 
 ### Currently Exploring
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Agents-8E44AD?style=flat-square" />
-  <img src="https://img.shields.io/badge/MLOps-0E75B6?style=flat-square" />
+<p>
+  <img src="https://img.shields.io/badge/AI%20Agents-00B4D8?style=flat-square" />
+  <img src="https://img.shields.io/badge/MLOps-34495E?style=flat-square" />
   <img src="https://img.shields.io/badge/LLMOps-6A5ACD?style=flat-square" />
   <img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-E67E22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Advanced%20NLP-16A085?style=flat-square" />
-  <img src="https://img.shields.io/badge/Model%20Optimization-34495E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Model%20Optimization-16A085?style=flat-square" />
 </p>
 
 ---
 
 <!-- ===================================================== -->
-<!--                  FEATURED PROJECTS                    -->
+<!--                    PROJECTS                           -->
 <!-- ===================================================== -->
 
-## 🚀 Featured Projects
+## `03` — Selected Projects
+
+<p align="center">
+  <i>Engineering intelligent systems at the intersection of AI, security and software.</i>
+</p>
 
 <table>
 <tr>
 <td>
 
-### 🛡️ 1. GuardSync – Enterprise AI Security Gateway
+### 01. 🛡️ GuardSync
+**Enterprise AI Security Gateway**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20Security-Enterprise%20Gateway-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Architecture-Two--Stage%20Guardrails-27AE60?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Deployment-AWS%20EC2-FF9900?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%20Security-Enterprise-00B4D8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Multi--LLM-Architecture-6A5ACD?style=flat-square" />
 </p>
 
-<i>A vendor-agnostic AI security gateway that enforces centralized security and compliance policies across multiple LLM providers.</i>
+A vendor-agnostic security gateway that enforces centralized security and compliance policies across multiple LLM providers.
 
-**Key Features**
+**Core Capabilities**
 
-- 🔐 Two-stage security pipeline: Pre-LLM and Post-LLM guardrails.
-- 🕵️ Enterprise PII detection and redaction using Presidio and spaCy.
-- 🧠 Toxicity detection using ToxicBERT.
-- 🚫 Hybrid topic-denial engine using regex and semantic similarity.
-- 🔄 Multi-provider execution across Google Gemini, Groq Llama and Ollama.
-- 📜 Centralized security policies using declarative YAML configuration.
-- 📊 Compliance-ready JSON audit logging.
-- 🔒 Checksum validation for sensitive identifiers and tokens.
+- Two-stage Pre-LLM and Post-LLM guardrails.
+- Enterprise PII detection and redaction using Presidio and spaCy.
+- Toxicity detection using ToxicBERT.
+- Hybrid topic-denial engine using regex and semantic similarity.
+- Multi-provider execution across Gemini, Groq Llama and Ollama.
+- Declarative YAML-based security policies.
+- Compliance-ready JSON audit logging.
+- Checksum validation for sensitive identifiers.
 
-**Technology Stack**
+**Stack:** Python · FastAPI · Presidio · spaCy · Transformers · Gemini · Groq · Ollama · Docker · AWS EC2
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Presidio-4B5563?style=flat-square" />
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square" />
-  <img src="https://img.shields.io/badge/ToxicBERT-FF6F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
-</p>
-
-<p align="center">
-  <a href="https://lnkd.in/gSuBep86">
-    <img src="https://img.shields.io/badge/View%20Project-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
+<p align="right">
+  <a href="https://lnkd.in/gSuBep86">Explore Project ↗</a>
 </p>
 
 </td>
@@ -228,42 +187,30 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 <tr>
 <td>
 
-### 🔐 2. AI-Driven Automated Code Review Assistant
+### 02. 🔐 AI-Driven Automated Code Review Assistant
+**AI-Powered Secure Code Analysis**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Dataset-27%2C318%20samples-2E86C1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Languages-6-28B463?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CI%2FCD-Integrated-8E44AD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Dataset-27%2C318%20Samples-00B4D8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Language%20Support-6-16A085?style=flat-square" />
 </p>
 
-<i>An AI-powered code review system that combines program analysis and machine learning to detect security vulnerabilities before code is merged.</i>
+An intelligent code review system combining program analysis and machine learning to identify security vulnerabilities before code is merged.
 
-**Key Features**
+**Core Capabilities**
 
-- 🧠 Fine-tuned CodeBERT for vulnerability detection.
-- 🌳 Tree-sitter-based source code parsing.
-- 🔎 AUG-PDG-based data-flow analysis.
-- 🔄 Tracks SOURCE → SINK → SANITIZATION flows.
-- 🛡️ Detects SQL Injection, XSS and Command Injection.
-- ⚙️ Integrated with GitHub Actions for CI/CD enforcement.
-- 📋 Generates APPROVE / REVIEW / REJECT decisions with explainable reasoning.
-- 🌐 Supports Python, Java, JavaScript, PHP, Ruby and Go.
+- Fine-tuned CodeBERT for vulnerability detection.
+- Tree-sitter-based source code parsing.
+- AUG-PDG-based data-flow analysis.
+- SOURCE → SINK → SANITIZATION tracking.
+- SQL Injection, XSS and Command Injection detection.
+- GitHub Actions CI/CD integration.
+- Explainable APPROVE / REVIEW / REJECT decisions.
 
-**Technology Stack**
+**Stack:** Python · CodeBERT · PyTorch · Tree-sitter · Transformers · GitHub Actions
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/CodeBERT-FFD21E?style=flat-square" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tree--sitter-3C3C3C?style=flat-square" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Sangeetha231005/code-review-assistant">
-    <img src="https://img.shields.io/badge/View%20Code-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
+<p align="right">
+  <a href="https://github.com/Sangeetha231005/code-review-assistant">Explore Repository ↗</a>
 </p>
 
 </td>
@@ -272,39 +219,30 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 <tr>
 <td>
 
-### ⚖️ 3. Ethos – Responsible AI Framework for Loan Approval
+### 03. ⚖️ Ethos
+**Responsible AI Framework for Loan Approval**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Recall-94.6%25-27AE60?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Ethics%20Rules-9-E67E22?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Protected%20Attributes-4-C0392B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Recall-94.6%25-16A085?style=flat-square" />
+  <img src="https://img.shields.io/badge/Ethical%20Rules-9-E67E22?style=flat-square" />
+  <img src="https://img.shields.io/badge/Protected%20Attributes-4-6A5ACD?style=flat-square" />
 </p>
 
-<i>An ethical machine learning framework that integrates fairness auditing, explainability and automated governance into loan approval prediction.</i>
+An end-to-end responsible machine learning framework integrating fairness auditing, explainability and automated ethical governance into loan approval prediction.
 
-**Key Features**
+**Core Capabilities**
 
-- 📜 YAML-based Ethical Charter with 9 rules across 5 categories.
-- 🔍 SHAP-based explainability for model predictions.
-- ⚖️ Fairness evaluation across 4 protected attributes.
-- 🧪 Reliability-gated 5-fold cross-validation.
-- 🚦 Hard-stop deployment gates for ethical compliance.
-- 📊 Complete ML pipeline covering preprocessing, feature engineering, training and evaluation.
+- YAML-based Ethical Charter with 9 rules across 5 categories.
+- SHAP-based explainability.
+- Fairness auditing across 4 protected attributes.
+- Reliability-gated 5-fold cross-validation.
+- Hard-stop deployment gates.
+- End-to-end machine learning pipeline.
 
-**Technology Stack**
+**Stack:** Python · Scikit-learn · SHAP · Pandas · NumPy
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/SHAP-E74C3C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-</p>
-
-<p align="center">
-  <a href="YOUR-ETHOS-REPOSITORY-LINK">
-    <img src="https://img.shields.io/badge/View%20Code-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
+<p align="right">
+  <a href="YOUR-ETHOS-REPOSITORY-LINK">Explore Repository ↗</a>
 </p>
 
 </td>
@@ -313,40 +251,30 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 <tr>
 <td>
 
-### 📜 4. TruthTerms AI – GraphRAG Legal Document Analysis
+### 04. 📜 TruthTerms AI
+**GraphRAG Legal Document Intelligence**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Architecture-Hybrid%20GraphRAG-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Answers-Citation%20Grounded-16A085?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-Google%20Gemini-8E75B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hybrid-GraphRAG-6A5ACD?style=flat-square" />
+  <img src="https://img.shields.io/badge/Citation-Grounded%20Answers-16A085?style=flat-square" />
 </p>
 
-<i>An intelligent legal document analysis application that retrieves information from legal documents and generates citation-grounded answers with traceable relationships.</i>
+An intelligent legal document analysis system that uses hybrid GraphRAG to retrieve information and generate citation-grounded answers with traceable relationships.
 
-**Key Features**
+**Core Capabilities**
 
-- 📄 PDF parsing, text extraction and document chunking.
-- 🧠 Semantic embeddings and retrieval.
-- 🕸️ Knowledge graph construction and graph traversal.
-- 🔗 Legal entity extraction using Gemini and Pydantic validation.
-- 📊 Interactive entity relationship graphs using Vis.js.
-- 📚 Citation-grounded answer generation.
-- ⚡ FastAPI-based backend.
+- PDF parsing, chunking and embedding generation.
+- Legal entity extraction using Gemini.
+- Pydantic-based structured validation.
+- Knowledge graph construction and traversal.
+- Interactive relationship graphs using Vis.js.
+- Citation-grounded answer generation.
+- FastAPI-based backend.
 
-**Technology Stack**
+**Stack:** Python · FastAPI · Gemini · ChromaDB · NetworkX · SQLite · Vis.js
 
-<p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/NetworkX-2C3E50?style=flat-square" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-</p>
-
-<p align="center">
-  <a href="YOUR-TRUTHTERMS-REPOSITORY-LINK">
-    <img src="https://img.shields.io/badge/View%20Code-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
+<p align="right">
+  <a href="YOUR-TRUTHTERMS-REPOSITORY-LINK">Explore Repository ↗</a>
 </p>
 
 </td>
@@ -356,148 +284,127 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 ---
 
 <!-- ===================================================== -->
-<!--                  RESEARCH PUBLICATIONS                -->
+<!--                  RESEARCH                             -->
 <!-- ===================================================== -->
 
-## 📚 Research Publications
+## `04` — Research & Publications
 
-### 1. CRADLE – AI Digital Assistant for Pregnancy Support
+### CRADLE
+**AI Digital Assistant for Pregnancy Support**
 
 <p>
-  <img src="https://img.shields.io/badge/Research-Healthcare%20AI-16A085?style=flat-square" />
-  <img src="https://img.shields.io/badge/Domain-Generative%20AI-6A5ACD?style=flat-square" />
+  <img src="https://img.shields.io/badge/Domain-Healthcare%20AI-00B4D8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Generative%20AI-6A5ACD?style=flat-square" />
 </p>
 
 **Journal:** Journal of Emerging Trends and Novel Research (JETNR)  
-**Publication Date:** April 2026
+**Published:** April 2026
 
-Co-authored a research paper proposing an AI-powered pregnancy support platform integrating:
+Co-authored research proposing an AI-powered pregnancy support platform integrating:
 
 - Maternal health and personalized healthcare guidance.
-- Retrieval-Augmented Generation (RAG) and Large Language Models.
+- Retrieval-Augmented Generation and LLMs.
 - Gamification and mental wellness support.
 - WebSockets and Django Channels.
-- Next.js for the frontend experience.
-- Real-time doctor–patient communication.
+- Next.js and real-time doctor–patient communication.
 
-**Research Areas:** Healthcare AI · RAG · LLMs · Generative AI · Real-Time Applications
+---
 
-### 2. SCANALYZE – Brain Tumor Detection
+### SCANALYZE
+**Brain Tumor Detection**
 
 <p>
-  <img src="https://img.shields.io/badge/Research-Medical%20AI-E67E22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Domain-Computer%20Vision-3498DB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Domain-Medical%20AI-00B4D8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-6A5ACD?style=flat-square" />
 </p>
 
 **Journal:** International Journal of Research Publication and Reviews  
-**Publication Date:** November 2025
+**Published:** November 2025
 
-Co-authored a research paper on brain tumor detection and classification using MRI images.
-
-**Key Research Contributions**
+Co-authored research on brain tumor detection and classification using MRI images.
 
 - Topological Data Analysis (TDA).
 - Low-Rank Tensor Decomposition (LRTD).
-- Ensemble Machine Learning algorithms.
-- Random Forest, SVM, KNN, XGBoost and AdaBoost.
+- Random Forest, SVM and KNN.
+- XGBoost and AdaBoost.
 - Automated feature extraction and explainable predictions.
 
-**Research Areas:** Medical Image Analysis · Machine Learning · Computer Vision · Explainable AI
+---
+
+<!-- ===================================================== -->
+<!--                  ACHIEVEMENTS                          -->
+<!-- ===================================================== -->
+
+## `05` — Achievements
+
+<table>
+<tr>
+<td align="center" width="33%">
+  <h1>🥇</h1>
+  <b>Hackathon Winner</b>
+  <p>24-Hour Hackathon</p>
+  <sub>Sri Shakthi Institute of Engineering and Technology</sub>
+</td>
+<td align="center" width="33%">
+  <h1>🥉</h1>
+  <b>Third Place</b>
+  <p>Paper Presentation</p>
+  <sub>Coimbatore Institute of Engineering and Technology</sub>
+</td>
+<td align="center" width="33%">
+  <h1>🚀</h1>
+  <b>College Round</b>
+  <p>Smart India Hackathon</p>
+  <sub>Advanced to college round</sub>
+</td>
+</tr>
+</table>
 
 ---
 
 <!-- ===================================================== -->
-<!--                     ACHIEVEMENTS                      -->
+<!--                 CERTIFICATIONS                        -->
 <!-- ===================================================== -->
 
-## 🏆 Achievements
+## `06` — Certifications
 
-| Achievement | Event / Organization |
+| Certification | Issuing Organization |
 |:--|:--|
-| 🥇 **Winner – 24-Hour Hackathon** | Sri Shakthi Institute of Engineering and Technology |
-| 🥉 **3rd Place – Paper Presentation** | Coimbatore Institute of Engineering and Technology |
-| 🚀 **Advanced to College Round** | Smart India Hackathon |
-| 💡 **Internship Opportunity** | Hackathon project experience |
+| 🤖 Make Agentic AI Work for You | IBM SkillsBuild |
+| 📊 Data Analytics Essentials | Cisco Networking Academy |
+| 🧠 Generative AI and Artificial Intelligence for Leaders | MTF Institute |
+| 🐍 Python Complete Course for Beginners | Udemy |
 
 ---
 
 <!-- ===================================================== -->
-<!--                    CERTIFICATIONS                     -->
+<!--                    CONNECT                             -->
 <!-- ===================================================== -->
 
-## 📜 Certifications
-
-| Certification | Issued By | Year |
-|:--|:--|:--:|
-| 🤖 **Make Agentic AI Work for You** | IBM SkillsBuild | 2026 |
-| 📊 **Data Analytics Essentials** | Cisco Networking Academy | 2026 |
-| 🧠 **Generative AI and Artificial Intelligence (AI) for Leaders** | MTF Institute | 2026 |
-| 🐍 **Python Complete Course for Beginners** | Udemy | 2026 |
-
----
-
-<!-- ===================================================== -->
-<!--                 TECHNICAL EVENTS                      -->
-<!-- ===================================================== -->
-
-## 🌟 Technical Events & Activities
-
-### 🚀 NVIDIA Expo – Blackwell to RTX
-
-📍 CODISSIA, Coimbatore | January 2026
-
-- Explored NVIDIA's GPU architecture evolution from Blackwell to RTX.
-- Learned about GPU acceleration in AI and Deep Learning.
-- Explored real-time ray tracing and AI-powered graphics.
-- Gained insights into AI inference, gaming and advanced rendering technologies.
-
----
-
-<!-- ===================================================== -->
-<!--                 GITHUB CONTRIBUTIONS                   -->
-<!-- ===================================================== -->
-
-## 📊 GitHub Statistics
+## `07` — Let's Connect
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sangeetha231005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sangeetha231005&layout=compact&theme=tokyonight&hide_border=true" />
+  <i>Interested in AI engineering, Generative AI, intelligent applications and building meaningful technology?</i>
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sangeetha231005&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🟩 Contribution Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2c5364/Sangeetha231005" alt="GitHub Contribution Chart" width="100%" />
-</p>
-
----
-
-<!-- ===================================================== -->
-<!--                       CONNECT                         -->
-<!-- ===================================================== -->
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI enthusiasts, researchers and people building meaningful technology.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sangeetha-m-2b10a8301/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-00B4D8?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:m.sangeethallal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Let's%20Connect-102A43?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/Sangeetha231005">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-102A43?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <i>⭐ Always learning, always building. Let's create AI that's useful, secure and trustworthy.</i>
+  <b>Always Learning. Always Building. Always Improving.</b>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+<p align="center">
+  <i>Let's engineer a smarter future with AI.</i>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:102A43,100:080D1B&height=130&section=footer" width="100%" />
