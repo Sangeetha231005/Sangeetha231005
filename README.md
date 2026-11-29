@@ -97,7 +97,7 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 ### Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
 </p>
 
 ### AI / ML / Deep Learning
@@ -119,13 +119,13 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 ### Backend & Frontend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,react,vite,nodejs" />
+  <img src="https://skillicons.dev/icons?i=fastapi,react,vite,nodejs" />
 </p>
 
 ### Databases & Vector Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase" />
 </p>
 
 <p align="center">
@@ -136,7 +136,7 @@ I enjoy working across the AI development lifecycle — from data preprocessing 
 ### DevOps & Development Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,vscode,postman,nginx" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
 </p>
 
 ### Currently Exploring
